@@ -1,0 +1,7 @@
+Welcome to the EcologieSeriousGame wiki!
+
+Game for children of 5-8 years.
+
+It were create in a week and use by a teacher at school.
+Dev AGILE with discussion on project and modify during weak.
+It's a PROTOTYPE.
